@@ -156,6 +156,24 @@
 <p class="note">Dosing is calculated from the stock concentrations entered above (mg of dissolved chemical per gram of solution), so results are given in grams of stock solution to weigh out — no volume/density assumptions. Mg stock = magnesium sulfate stock. Ca stock = calcium chloride stock. Alk stock = your selected alkalinity source stock (baking soda or potassium bicarbonate).</p>
 <p id="base-warn" class="note" style="color: #a05a00; margin-top: 8px; display: none;"></p>
 
+<hr>
+
+<h2 style="font-size: 16px; font-weight: 600; margin: 0 0 8px;">Roast level</h2>
+<p style="font-size: 12px; color: #666; margin-top: 0; margin-bottom: 10px;">Drag to jump to a recommended recipe, or watch it track where your current sliders fall. Number scale (1&ndash;100) lets you note and replicate an exact position later.</p>
+<input type="range" id="roast" min="1" max="100" step="1" value="34" style="width: 100%;" />
+<div style="display: flex; justify-content: space-between; font-size: 11px; color: #888; margin-top: 4px; margin-bottom: 10px;">
+  <span>Light</span>
+  <span>Medium</span>
+  <span>Dark</span>
+  <span>Extra dark</span>
+</div>
+<div style="display: flex; align-items: center; gap: 8px; margin-bottom: 20px;">
+  <label for="roast-num" style="font-size: 13px;">Position (1&ndash;100)</label>
+  <input type="number" id="roast-num" min="1" max="100" step="1" value="34" inputmode="numeric" style="flex: none; width: 4.5em; font-size: 16px; padding: 4px 6px; text-align: center;" />
+</div>
+
+<hr>
+
 <h2 style="font-size: 16px; font-weight: 600; margin: 24px 0 4px;">Predicted TDS pen reading</h2>
 <p style="font-size: 12px; color: #666; margin-top: 0; margin-bottom: 8px; line-height: 1.5;">Check your pen after each stock addition, in this order. Cumulative, for the water volume above.</p>
 <label for="penscale">Pen scale</label>
@@ -175,22 +193,6 @@
   </tbody>
 </table>
 <p class="note" style="margin-top: 8px;">Estimate only: ion conductivities at 25&deg;C, no temperature or activity correction, so expect roughly &plusmn;10%. Dissolved ions exclude the water of hydration in Epsom salt. Sulfate/chloride already in starting water isn't counted.</p>
-
-<hr>
-
-<h2 style="font-size: 16px; font-weight: 600; margin-bottom: 8px;">Roast level</h2>
-<p style="font-size: 12px; color: #666; margin-top: 0; margin-bottom: 10px;">Drag to jump to a recommended recipe, or watch it track where your current sliders fall. Number scale (1&ndash;100) lets you note and replicate an exact position later.</p>
-<input type="range" id="roast" min="1" max="100" step="1" value="34" style="width: 100%;" />
-<div style="display: flex; justify-content: space-between; font-size: 11px; color: #888; margin-top: 4px; margin-bottom: 10px;">
-  <span>Light</span>
-  <span>Medium</span>
-  <span>Dark</span>
-  <span>Extra dark</span>
-</div>
-<div style="display: flex; align-items: center; gap: 8px; margin-bottom: 20px;">
-  <label for="roast-num" style="font-size: 13px;">Position (1&ndash;100)</label>
-  <input type="number" id="roast-num" min="1" max="100" step="1" value="34" inputmode="numeric" style="flex: none; width: 4.5em; font-size: 16px; padding: 4px 6px; text-align: center;" />
-</div>
 
 <hr>
 
